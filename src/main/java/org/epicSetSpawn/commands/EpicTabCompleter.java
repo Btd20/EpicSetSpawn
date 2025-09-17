@@ -24,6 +24,9 @@ public class EpicTabCompleter implements TabCompleter {
             if ("spawn".startsWith(args[0].toLowerCase())) {
                 completions.add("spawn");
             }
+            if ("see".startsWith(args[0].toLowerCase())) {
+                completions.add("see");
+            }
 
             return completions;
         }

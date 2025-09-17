@@ -23,12 +23,6 @@ public class EpicCommandExecutor implements CommandExecutor {
 
         FileConfiguration config = plugin.getConfig();
 
-        if (args.length == 1 && args[0].equalsIgnoreCase("reload")) {
-            plugin.loadConfig();
-            MessageUtil.sendMessage(sender, config.getString("messages.plugin-reloaded"));
-            return true;
-        }
-
         if (args.length == 1 && args[0].equalsIgnoreCase("setspawn")) {
             if (!(sender instanceof Player player)) {
                 MessageUtil.sendMessage(sender, config.getString("messages.in-game-command"));
@@ -71,6 +65,18 @@ public class EpicCommandExecutor implements CommandExecutor {
 
             Teleport teleport = new Teleport(plugin);
             teleport.teleportToSpawn(player);
+            return true;
+        }
+
+        if (args.length == 1 && args[0].equalsIgnoreCase("reload")) {
+
+            if (!sender.hasPermission("epicsetspawn.reload")) {
+                MessageUtil.sendMessage(player, plugin.getConfigYaml().getString("messages.no-permission"));
+                return true;
+            }
+
+            plugin.loadConfig();
+            MessageUtil.sendMessage(sender, config.getString("messages.plugin-reloaded"));
             return true;
         }
 

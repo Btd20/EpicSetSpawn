@@ -38,6 +38,7 @@ set-spawn:
 
 teleport:
   need-permission: false
+  spawn-on-join: true
   cooldown: 5
   chat:
     enabled: true
