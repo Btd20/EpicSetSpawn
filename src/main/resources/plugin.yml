@@ -1,0 +1,11 @@
+name: EpicSetSpawn
+version: '${project.version}'
+main: org.epicSetSpawn.EpicSetSpawn
+api-version: '1.21'
+commands:
+  epicspawn:
+    description: Open the main menu.
+    usage: /epicspawn [reload|setspawn|spawn]
+  spawn:
+    description: Teleport to spawn
+    usage: /spawn

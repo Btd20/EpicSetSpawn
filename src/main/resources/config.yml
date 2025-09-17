@@ -1,0 +1,113 @@
+##########################
+#     EpicSetSpawn       #
+##########################
+# Author: Beeted_
+# Version: 2.1.0
+
+# For support: https://discord.gg/3k4MbQ3KNv
+# If you liked the plugin, I would greatly appreciate a review on the Spigot page :)
+
+config-version: 1
+
+
+set-spawn:
+  chat:
+    enabled: true
+    chat-message: "&aYou have set the spawn at your current location."
+    chat-message-error: "&cAn error occurred while saving spawn."
+  title:
+    enabled: true
+    title: "&a&lSPAWN SET"
+    subtitle: "&7The spawn has been set"
+    fade-in: 20
+    time: 60
+    fade-out: 20
+  actionbar:
+    enabled: true
+    message: "&aSpawn set successfully!"
+    time: 60
+  sound:
+    enabled: true
+    sound: ENTITY_PLAYER_LEVELUP  # Any valid Bukkit sound.
+    volume: 1.0
+    pitch: 1.0
+  particles:
+    enabled: true
+    type: "VILLAGER_HAPPY" # Any valid Bukkit Particle.
+    effect: "SQUARE" # "SQUARE", "AURA" or "SPHERE".
+
+teleport:
+  need-permission: false
+  cooldown: 5
+  chat:
+    enabled: true
+    chat-message: "&aYou have traveled to spawn!"
+    chat-message-error: "&cAn error occurred while traveling to spawn."
+    chat-message-cooldown: "&aTeleportation will start in &7%timer% &aseconds. Do not move!"
+    chat-message-canceled: "&cTeleport cancelled because you moved!"
+    chat-message-in-progress: "&cYou already have a teleport in progress!"
+  title:
+    enabled: true
+    title: "&a&lSPAWN"
+    subtitle: "&7Welcome to spawn!"
+    fade-in: 20
+    time: 60
+    fade-out: 20
+  cooldown-title:
+    enabled: true
+    color: GREEN
+    bold: true
+    subtitle: "&7Don't move!"
+  actionbar:
+    enabled: true
+    message: "&aWelcome to spawn!"
+    time: 60
+  cooldown-actionbar:
+    enabled: true
+    color: GREEN
+    bold: true
+    left-text: "&7Teleporting in "
+    right-text: " &7seconds"
+  sound:
+    enabled: true
+    sound: ENTITY_PLAYER_LEVELUP  # Any valid Bukkit sound.
+    volume: 1.0
+    pitch: 1.0
+  particles:
+    enabled: true
+    type: "VILLAGER_HAPPY" # Any valid Bukkit Particle.
+    effect: "SQUARE" # "SQUARE", "AURA" or "SPHERE".
+
+see-spawn:
+  cooldown: 5
+  chat:
+    enabled: true
+    chat-message: "&aShowing spawn location..."
+    chat-message-error: "&cAn error occurred while showing spawn location."
+  title:
+    enabled: true
+    title: "&a&lSHOWING SPAWN"
+    subtitle: "&7Now you can see the spawn"
+    fade-in: 20
+    time: 60
+    fade-out: 20
+  actionbar:
+    enabled: true
+    message: "&aShowing spawn location..."
+    time: 60
+  sound:
+    enabled: true
+    sound: ENTITY_PLAYER_LEVELUP  # Any valid Bukkit sound.
+    volume: 1.0
+    pitch: 1.0
+  particles:
+    enabled: true
+    type: "VILLAGER_HAPPY" # Any valid Bukkit Particle.
+    effect: "SQUARE" # "SQUARE", "AURA" or "SPHERE".
+
+messages:
+  player-only-command: "&cThis command can only be used by one player."
+  plugin-reloaded: "&aThe configuration has been updated successfully."
+  in-game-command: "&cThis command can only be used in game."
+  no-permission: "&cYou are not allowed to do that."
+  spawn-not-set: "&cSpawn is not set."
