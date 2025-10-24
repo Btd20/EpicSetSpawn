@@ -47,7 +47,11 @@ public final class EpicSetSpawn extends JavaPlugin {
         this.getCommand("spawn").setExecutor(new EpicCommandExecutor(this));
         this.getCommand("epicspawn").setTabCompleter(new EpicTabCompleter());
 
+        Teleport teleport = new Teleport(this);
         getServer().getPluginManager().registerEvents(new JoinListener(this, spawn), this);
+        getServer().getPluginManager().registerEvents(new VoidListener(this, teleport), this);
+        getServer().getPluginManager().registerEvents(new FirstJoinListener(this, teleport), this);
+        getServer().getPluginManager().registerEvents(new DeathSpawnListener(this, teleport), this);
 
         PluginCommand spawnCommand = getCommand("spawn");
         if (spawnCommand != null) {

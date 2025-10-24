@@ -186,7 +186,7 @@ public class Teleport {
         }.runTaskTimer(plugin, 0, 20); // 20 ticks = 1 segundo
     }
 
-    private Location getSpawnLocation() {
+    public Location getSpawnLocation() {
         SetSpawn setSpawn = plugin.getSpawn(); // Obtener la instancia correcta
 
         if (!setSpawn.getSpawnYaml().contains("spawn.world")) return null;
@@ -219,7 +219,7 @@ public class Teleport {
         return sound;
     }
 
-    private void applyTeleportEffects(Player player, Location spawn) {
+    public void applyTeleportEffects(Player player, Location spawn) {
 
         // =================== Chat ===================
         if (plugin.getConfig().getBoolean("teleport.chat.enabled", true)) {
